@@ -1,0 +1,45 @@
+/* Estilização Geral da Página */
+body {
+    background-color: #1e1e24;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    margin-bottom: 5px;
+    color: #deff9a;
+}
+
+p {
+    margin-bottom: 30px;
+    color: #a4b0be;
+    font-size: 1.1em;
+}
+
+/* --- DICA CSS DO ENUNCIADO (Com melhorias de centralização) --- */
+#caixa-magica {
+    width: 300px;
+    height: 300px;
+    background-color: white;
+    margin: auto;
+    align-content: center;
+    
+    border: 4px solid;
+    border-radius: 30px;
+
+    /* Adições extras para centralizar o texto por dentro da caixa */
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #000000;
+    
+    /* Transição suave para que as mudanças de tamanho e cor fiquem fluidas */
+    transition: all 0.2s ease-out; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
